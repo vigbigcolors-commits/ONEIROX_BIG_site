@@ -40,6 +40,7 @@ let somaticFollowable = new Set();
 const RESTORED_BY_PILLAR = {
   "recurring-dreams": [
     { href: "/dreaming-about-someone-you-havent-seen-in-years/", label: "Dreaming About Someone You Haven't Seen in Years" },
+    { href: "/dream-about-meeting-someone-new-meaning/", label: "Dream About Meeting Someone New" },
   ],
   snakes: [
     { href: "/dream-about-big-snake-meaning-interpretation/", label: "Dream About a Big Snake" },
@@ -47,6 +48,14 @@ const RESTORED_BY_PILLAR = {
   dogs: [
     { href: "/dream-about-a-dog-in-your-house/", label: "Dream About a Dog in Your House" },
     { href: "/dream-about-saving-a-dog/", label: "Dream About Saving a Dog" },
+    { href: "/dream-about-a-black-dog-meaning-interpretation/", label: "Dream About a Black Dog" },
+    { href: "/dream-about-a-dog-barking-at-you-meaning-interpretation/", label: "Dream About a Dog Barking at You" },
+  ],
+  "exam-anxiety-dreams": [
+    { href: "/dream-about-being-caught-cheating-in-exam/", label: "Dream About Being Caught Cheating in an Exam" },
+  ],
+  "money-and-wealth": [
+    { href: "/dream-about-winning-the-lottery-meaning/", label: "Dream About Winning the Lottery" },
   ],
 };
 
